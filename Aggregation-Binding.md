@@ -1,0 +1,1 @@
+Aggregation binding is used to automatically create child controls according to model data.
